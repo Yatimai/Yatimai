@@ -47,6 +47,14 @@ Merged in three repositories of the
   1.01x, 0.99x and 0.98x the judge's fastest cuBLASLt configuration, with
   the tools and raw outputs in the repository.
 
+## LLM Serving
+
+- **[serve-ladder](https://github.com/Yatimai/serve-ladder)** : NVIDIA's
+  Nemotron 3 Super (120B, NVFP4) served with vLLM on two B200 GPUs, from
+  4.8 to 19.1 requests/s held within a fixed response-time target, and
+  from $0.56 to $0.15 per million tokens, by two serving settings, with
+  the records and the tables in the repository.
+
 ## Applied AI Systems
 
 - **[finsight](https://github.com/Yatimai/finsight)** : visual RAG
