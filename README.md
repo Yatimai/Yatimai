@@ -39,14 +39,6 @@ Merged in three repositories of the
 - [**cast_to_fp4 per-rank torch.compile recompilation fix**](https://github.com/vllm-project/compressed-tensors/pull/741) :
   removes a Dynamo recompile storm on NVFP4 MoE generation
 
-## GPU Kernels
-
-- **[gemm-ladder](https://github.com/Yatimai/gemm-ladder)** : an fp16 GEMM
-  built step by step on a T4, an A100, an H100 and a B200, from NVIDIA's
-  tensor-core sample, adapted (0.61x, 0.27x, 0.16x and 0.09x), to 1.04x,
-  1.01x, 0.99x and 0.98x the judge's fastest cuBLASLt configuration, with
-  the tools and raw outputs in the repository.
-
 ## LLM Serving
 
 - **[serve-ladder](https://github.com/Yatimai/serve-ladder)** : NVIDIA's
@@ -54,6 +46,14 @@ Merged in three repositories of the
   4.8 to 19.1 requests/s held within a fixed response-time target, and
   from $0.56 to $0.15 per million tokens, by two serving settings, with
   the records and the tables in the repository.
+
+## GPU Kernels
+
+- **[gemm-ladder](https://github.com/Yatimai/gemm-ladder)** : an fp16 GEMM
+  built step by step on a T4, an A100, an H100 and a B200, from NVIDIA's
+  tensor-core sample, adapted (0.61x, 0.27x, 0.16x and 0.09x), to 1.04x,
+  1.01x, 0.99x and 0.98x the judge's fastest cuBLASLt configuration, with
+  the tools and raw outputs in the repository.
 
 ## Applied AI Systems
 
