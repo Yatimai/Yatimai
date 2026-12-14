@@ -55,7 +55,7 @@ Merged in three repositories of the
   1.01x, 0.99x and 0.98x the judge's fastest cuBLASLt configuration, with
   the tools and raw outputs in the repository.
 
-## Applied AI Systems
+## Applied LLM Systems
 
 - **[finsight](https://github.com/Yatimai/finsight)** : visual RAG
   over 10 French annual reports (ColQwen2.5 + Qdrant).
