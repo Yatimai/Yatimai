@@ -23,12 +23,6 @@ Merged in three repositories of the
   fixes `erase_node` crash on Granite4 GPTQ
 - [**Packed weight handling in granite4 to_3d_expert**](https://github.com/vllm-project/llm-compressor/pull/2425) :
   W4A16 support
-- [**SmoothQuant regex fix for q_a_proj**](https://github.com/vllm-project/llm-compressor/pull/2421) :
-  DeepSeek and GLM-5
-- [**SmoothQuant mapping for GLM-5**](https://github.com/vllm-project/llm-compressor/pull/2419)
-- [**AWQ mapping for GLM-5**](https://github.com/vllm-project/llm-compressor/pull/2418)
-- [**MR-GPTQ example**](https://github.com/vllm-project/llm-compressor/pull/2751) :
-  QuIP + GPTQ + NVFP4A16
 
 ### [compressed-tensors](https://github.com/vllm-project/compressed-tensors) : safetensors extension for sparse and quantized tensors
 
